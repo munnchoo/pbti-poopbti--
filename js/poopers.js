@@ -1,0 +1,197 @@
+// 16 种 Pooper 人格档案
+// key = 4维组合 Anywhere/Comfort_Body/Mind_Mission/Lifestyle_Free/Private
+
+export const POOPERS = {
+  Anywhere_Body_Mission_Free: {
+    code: 'AABF', name: 'Group Chat Pooper', cn: '群聊型', img: 'images/01_group_chat.png',
+    color: '#4A90E2', accent: '#FFD700',
+    slogan: '别人是在上厕所，你是在群里开董事会。',
+    intro: '你的人生有两个工位，一个在办公桌，一个在马桶。别人觉得你消失了 10 分钟，其实你已经回了 83 条群消息、点了 17 个赞、看完两条热搜，顺手还买了杯奶茶。厕所只是你的 Wi-Fi 增强区，是你处理人际关系的第二现场。你能一心二用，在最私密的空间里维持着最热闹的社交网络。',
+    traits: ['Phone', 'GroupChat', 'Speed'],
+    radar: { 社交: 5, 洁癖: 2, 摸鱼: 5, 憋功: 1 },
+    good: 'Silent Pooper', goodReason: '他不会打扰你发消息，隔间共存互不干涉。',
+    bad: 'Speed Pooper', badReason: '他一分钟就出来了，而你的视频才刚开始。',
+    beat: 97,
+    share: 'PBTI 测出来 Group Chat Pooper，厕所是我的第二客厅——顺便打败了 97% 的同类型。'
+  },
+  Anywhere_Body_Lifestyle_Free: {
+    code: 'ABLF', name: 'Public Pooper', cn: '公共型', img: 'images/02_public.png',
+    color: '#50C878', accent: '#2c8a54',
+    slogan: '别人的雷区，是你的主场。',
+    intro: '机场、商场、学校、办公室——一切皆可。你的调节能力极强，从不挑环境，心态稳如老狗，完全不受外人影响。公司厕所排长队？你是那个秒进秒出的人。旅游出差从不担心如厕问题，任何公共厕所都能让你保持原有节奏。你把"随遇而安"这四个字，践行到了人类最私密的角落。',
+    traits: ['Speed', 'RiskTaker', 'Schedule'],
+    radar: { 社交: 4, 洁癖: 1, 摸鱼: 2, 憋功: 3 },
+    good: 'Home Pooper', goodReason: '互补型，你的敢闯配他的死宅。',
+    bad: 'Bathroom Critic Pooper', badReason: '他嫌脏，但你无所畏惧。',
+    beat: 90,
+    share: '我是 Public Pooper，全国 10% 的人跟我一样在公共厕所自在。'
+  },
+  Comfort_Body_Lifestyle_Private: {
+    code: 'CBLP', name: 'Home Pooper', cn: '居家型', img: 'images/03_home.png',
+    color: '#F4A460', accent: '#d97c2b',
+    slogan: '外面的厕所再干净，也不是我的。',
+    intro: '你坚决只在家上，外出能忍则忍。你极度依赖熟悉的环境，熟悉自家的节奏、光线甚至那卷特定的纸。旅行第二天就开始难受，回家第一件事就是冲进厕所。朋友家？憋着。商场？再忍忍。你家的厕所，可能是全屋你最有安全感的地方——那是你和世界之间最后一道舒适的防线。',
+    traits: ['Home', 'BathroomCritic', 'OfficeAvoider'],
+    radar: { 社交: 1, 洁癖: 4, 摸鱼: 2, 憋功: 5 },
+    good: 'Public Pooper', goodReason: '带你出门时帮你解决如厕焦虑。',
+    bad: 'Emergency Pooper', badReason: '突发情况你根本无法应对。',
+    beat: 91,
+    share: 'Home Pooper 在此——出门在外，能不上就不上是我的底线。'
+  },
+  Comfort_Body_Lifestyle_Free: {
+    code: 'CBLF', name: 'Phone Pooper', cn: '手机型', img: 'images/04_phone.png',
+    color: '#9B59B6', accent: '#7d3c98',
+    slogan: '流程不完整 = 没拉完。',
+    intro: '你必须带手机进厕所，不刷一会儿就感觉整件事没有完成。视频、微博、小红书、抖音四件套是你的标配，最少 15 分钟起步。起来腿麻了才意识到已经过去 25 分钟，看完一集综艺都是基础操作。对你来说，厕所不是功能空间，而是货真价实的第二客厅——一个可以名正言顺独处、摸鱼、放空的私人影院。',
+    traits: ['Phone', 'LongSession', 'Schedule'],
+    radar: { 社交: 3, 洁癖: 2, 摸鱼: 5, 憋功: 2 },
+    good: 'Long Session Pooper', goodReason: '一起刷，一起摸鱼。',
+    bad: 'Speed Pooper', badReason: '节奏差太大，他出来你还没解锁。',
+    beat: 92,
+    share: 'PBTI 测出来是 Phone Pooper，确认了——厕所就是我的第二客厅。'
+  },
+  Anywhere_Body_Mission_Private: {
+    code: 'ABMP', name: 'Speed Pooper', cn: '速战速决型', img: 'images/05_speed.png',
+    color: '#E74C3C', accent: '#b03a2e',
+    slogan: '进去 1 分钟，出来像什么都没发生。',
+    intro: '你是极致的效率主义者，目标导向，绝不分心。不刷手机、不思考人生、连冲水都是一气呵成的大事。平均 90 秒一局，进去像特工执行任务，出来就彻底忘记。你把如厕这件事从生活里高效地"外包"掉了，不占用任何情绪与时间预算。别人在厕所度过人生，你只是在厕所路过。',
+    traits: ['Speed', 'Silent', 'CourtesyFlush'],
+    radar: { 社交: 2, 洁癖: 3, 摸鱼: 1, 憋功: 3 },
+    good: 'Coffee Pooper', goodReason: '咖啡触发 + 速战速决 = 完美组合。',
+    bad: 'Phone Pooper', badReason: '你出来了，他连视频都没暂停。',
+    beat: 92,
+    share: 'Speed Pooper 报到——平均 90 秒一局，打败 92% 的拖延星人。'
+  },
+  Comfort_Body_Mission_Free: {
+    code: 'CBMF', name: 'Coffee Pooper', cn: '咖啡触发型', img: 'images/06_coffee.png',
+    color: '#6F4E37', accent: '#4a3323',
+    slogan: '不喝咖啡的我，肠道是不工作的。',
+    intro: '咖啡因是你的肠道启动器。早晨流程雷打不动：起床 → 咖啡 → 厕所 → 出门。公司下午一杯美式，立刻又来感觉，规律得像上了发条。你的节奏稳定、可预测，几乎可以拿咖啡当闹钟。但周末不喝咖啡的日子就有点艰难——你和这杯棕色液体之间，早已形成了某种连体婴般的默契。',
+    traits: ['Coffee', 'Schedule', 'PostMeal'],
+    radar: { 社交: 3, 洁癖: 3, 摸鱼: 2, 憋功: 2 },
+    good: 'Schedule Pooper', goodReason: '都是规律派，作息一拍即合。',
+    bad: 'Vacation Pooper', badReason: '旅行不喝咖啡，他就彻底不顺了。',
+    beat: 93,
+    share: 'PBTI 测出来 Coffee Pooper，咖啡和厕所是我的连体婴。'
+  },
+  Anywhere_Mind_Mission_Private: {
+    code: 'AMMP', name: 'Schedule Pooper', cn: '定时型', img: 'images/07_schedule.png',
+    color: '#2ECC71', accent: '#229954',
+    slogan: '到点了就要上，跟时间表走。',
+    intro: '你像设了闹钟一样精准。固定时间、固定流程、规律性极强。起床后 30 分钟必去，一天 1-2 次雷打不动，错过时间反而会隐隐焦虑。你的身体自带日程表，把最不可控的生理需求，管理成了最可控的一环。别人羡慕你的规律，其实你只是把"随缘"这件事从人生里彻底删除了。',
+    traits: ['Schedule', 'Coffee', 'PostMeal'],
+    radar: { 社交: 2, 洁癖: 3, 摸鱼: 2, 憋功: 3 },
+    good: 'Coffee Pooper', goodReason: '都爱规律，堪称作息双胞胎。',
+    bad: 'Emergency Pooper', badReason: '计划永远赶不上他的变化。',
+    beat: 93,
+    share: 'Schedule Pooper 准时报到——比我的闹钟还准。'
+  },
+  Anywhere_Mind_Lifestyle_Private: {
+    code: 'AMLP', name: 'Mystery Pooper', cn: '神秘型', img: 'images/08_mystery.png',
+    color: '#34495E', accent: '#212f3d',
+    slogan: '没人知道我什么时候去的，但我从未缺席。',
+    intro: '你行踪隐蔽、节奏不固定、完全不可推测，却又稳定发挥、从不掉链子。同事以为你一直在线，其实你刚不动声色地去了一趟。你从不因厕所问题影响工作，始终保持着一种低调的神秘感。你把这件人人都做的事，处理得像顶级特工执行的机密任务——无痕、准时、滴水不漏。',
+    traits: ['Mystery', 'Phantom', 'Schedule'],
+    radar: { 社交: 1, 洁癖: 3, 摸鱼: 3, 憋功: 4 },
+    good: 'Phantom Pooper', goodReason: '都是隐形人，彼此心照不宣。',
+    bad: 'Noisy Pooper', badReason: '他动静太大，和你完全相反。',
+    beat: 94,
+    share: 'Mystery Pooper —— 没人知道我什么时候去的，但我稳定得像 KPI。'
+  },
+  Anywhere_Mind_Lifestyle_Free: {
+    code: 'AMLF', name: 'Risk Taker Pooper', cn: '冒险型', img: 'images/09_risk_taker.png',
+    color: '#FF6B35', accent: '#d94f1c',
+    slogan: '别人不敢上的地方，我敢。',
+    intro: '你心理素质极强，不挑环境，哪儿都敢上，临场发挥稳定。朋友家、公司、出租屋，在你眼里都像自己家。上完你还会顺带评价一下这家厕所有多干净，心态比谁都稳。对你而言，只要门能锁上，那就是你的主场。你把探险精神从户外一直带进了最私密的空间。',
+    traits: ['RiskTaker', 'Public', 'Speed'],
+    radar: { 社交: 4, 洁癖: 1, 摸鱼: 2, 憋功: 2 },
+    good: 'Shy Pooper', goodReason: '他不敢上的地方，你替他探路。',
+    bad: 'Bathroom Critic Pooper', badReason: '他嫌脏你嫌糙，谁也说服不了谁。',
+    beat: 94,
+    share: 'Risk Taker Pooper 报到——厕所只要能锁门就是我的主场。'
+  },
+  Comfort_Body_Mission_Private: {
+    code: 'CBMP', name: 'Bathroom Critic Pooper', cn: '厕所评论家型', img: 'images/10_critic.png',
+    color: '#16A085', accent: '#0e6b57',
+    slogan: '我可以上，但我得先打分。',
+    intro: '你极度挑剔，纸品、门锁、味道、灯光都要逐项打分。出门先看厕所评价，朋友家厕所太脏就直接憋回家，还会在朋友圈发"这家的厕所不及格"。你对卫生有近乎苛刻的敏感度，把如厕升级成了一场严肃的品质审核。你不是难伺候，你只是对生活的每个角落都有标准。',
+    traits: ['BathroomCritic', 'Luxury', 'Layer'],
+    radar: { 社交: 2, 洁癖: 5, 摸鱼: 2, 憋功: 4 },
+    good: 'Luxury Pooper', goodReason: '都追求品质，审美高度一致。',
+    bad: 'Public Pooper', badReason: '他无所畏惧，你步步惊心。',
+    beat: 95,
+    share: 'Bathroom Critic Pooper 打卡——3.5 分，扣分项是门锁松。'
+  },
+  Anywhere_Mind_Mission_Free: {
+    code: 'AMMF', name: 'Emergency Pooper', cn: '突发型', img: 'images/11_emergency.png',
+    color: '#E67E22', accent: '#b8621a',
+    slogan: '平时没事，一来感觉就是"立刻马上"！',
+    intro: '你爆发力惊人，来感觉时是世界上跑得最快的人，忍功却几乎为零。找厕所像在演一部惊险动作片，一旦解决立刻满血复活。你的身体没有中间状态——要么风平浪静，要么世界末日。生活对你而言就是一场随时可能触发的限时挑战，好在你从没真正失手过（大概）。',
+    traits: ['Emergency', 'Speed', 'Public'],
+    radar: { 社交: 3, 洁癖: 2, 摸鱼: 1, 憋功: 1 },
+    good: 'Public Pooper', goodReason: '哪都能上的他，是你的救星。',
+    bad: 'Home Pooper', badReason: '关键时刻他连厕所都找不到。',
+    beat: 95,
+    share: 'Emergency Pooper 报到——3 分钟不解决就是世界末日。'
+  },
+  Anywhere_Body_Lifestyle_Private: {
+    code: 'ABLP', name: 'Vacation Pooper', cn: '旅行便秘型', img: 'images/12_vacation.png',
+    color: '#1ABC9C', accent: '#128f77',
+    slogan: '出门第一天就上不出来，是常态。',
+    intro: '你有典型的旅行便秘综合征，对环境极其敏感。飞机、火车、酒店统统不顺，旅行第 3 天最痛苦，回家第一件事就是奔向厕所。你的身体像个恋家的孩子，只在熟悉的地方才肯放松。你渴望远方，可你的肠道，永远最想念家里那个座位。',
+    traits: ['Vacation', 'Mystery', 'Home'],
+    radar: { 社交: 2, 洁癖: 3, 摸鱼: 2, 憋功: 4 },
+    good: 'Coffee Pooper', goodReason: '一杯咖啡是你旅途的救命稻草。',
+    bad: 'Public Pooper', badReason: '他在哪都顺，只会衬得你更惨。',
+    beat: 96,
+    share: 'Vacation Pooper 报到——出门第 3 天，是我最痛苦的日子。'
+  },
+  Comfort_Mind_Mission_Private: {
+    code: 'CMMP', name: 'Shy Pooper', cn: '害羞型', img: 'images/13_shy.png',
+    color: '#FF8FAB', accent: '#e06382',
+    slogan: '厕所里有人？告辞。',
+    intro: '你必须独自完成，有人在场就彻底罢工，羞耻度拉满。听见脚步声会本能暂停，商场厕所有人排队就换楼层，朋友家有其他人在就直接告辞。你选择隔间会绕路，甚至能靠意念憋到高峰期结束。你把如厕这件小事，活成了一场需要天时地利人和的秘密仪式。',
+    traits: ['Silent', 'Home', 'OfficeAvoider'],
+    radar: { 社交: 1, 洁癖: 4, 摸鱼: 2, 憋功: 5 },
+    good: 'Risk Taker Pooper', goodReason: '他替你探路、清场，是你的护卫。',
+    bad: 'Group Chat Pooper', badReason: '他在隔壁聊得欢，你彻底没法开工。',
+    beat: 96,
+    share: 'Shy Pooper——厕所里有人 = 我没法拉。'
+  },
+  Comfort_Mind_Mission_Free: {
+    code: 'CMMF', name: 'Nervous Pooper', cn: '紧张触发型', img: 'images/14_nervous.png',
+    color: '#8E44AD', accent: '#6c3483',
+    slogan: '大事前 10 分钟，厕所已经在我脑海里排队。',
+    intro: '你是情绪与肠胃深度联动的选手，紧张就会触发。考试前必去 1-2 次，面试、约会、演讲前也逃不掉，越是大事越频繁。你的肠道像个诚实的情绪探测器，嘴上说不紧张，身体早已给出答案。大脑还在硬撑镇定，肠道却第一个泄了密。',
+    traits: ['Nervous', 'PreEvent', 'Emergency'],
+    radar: { 社交: 2, 洁癖: 3, 摸鱼: 2, 憋功: 2 },
+    good: 'Pre Event Pooper', goodReason: '都爱活动前清空，同频共振。',
+    bad: 'Mystery Pooper', badReason: '他稳如老狗，反衬你的手忙脚乱。',
+    beat: 97,
+    share: 'Nervous Pooper——大脑紧张，肠道最知道。'
+  },
+  Comfort_Mind_Lifestyle_Private: {
+    code: 'CMLP', name: 'Long Session Pooper', cn: '久坐型', img: 'images/15_long_session.png',
+    color: '#3498DB', accent: '#2471a3',
+    slogan: '我不在厕所，我只是在厕所。',
+    intro: '你 20 分钟起步，可能在刷剧，可能在发呆，也可能在认真思考人生。厕所是你思考人生的最佳场所，出来腿麻了才知道已经过去 30 分钟，同事一度以为你失踪。你把这方小天地经营成了一间私人冥想室——在这里，时间是停摆的，世界是安静的，只有你和你自己。',
+    traits: ['LongSession', 'Phone', 'Schedule'],
+    radar: { 社交: 2, 洁癖: 2, 摸鱼: 5, 憋功: 3 },
+    good: 'Phone Pooper', goodReason: '一起刷，谁也不催谁。',
+    bad: 'Speed Pooper', badReason: '你刚坐下，他已经洗完手了。',
+    beat: 97,
+    share: 'Long Session Pooper——二十分钟起步是我的底线。'
+  },
+  Comfort_Mind_Lifestyle_Free: {
+    code: 'CMLF', name: 'Luxury Pooper', cn: '精致型', img: 'images/16_luxury.png',
+    color: '#D4AF37', accent: '#a9871f',
+    slogan: '湿厕纸 + 香氛 + 马桶垫 = 仪式感。',
+    intro: '你全套装备加身：湿厕纸、香氛、马桶垫一个不少，只上特定级别的厕所，对环境要求极高。出差必带湿厕纸，朋友家厕所没香氛就想告辞，家里的厕所被你打造成了一件艺术品。对你来说，如厕不是生理需求，而是一场需要仪式感的生活美学实践。精致，是刻进你 DNA 的本能。',
+    traits: ['Luxury', 'BathroomCritic', 'Phone'],
+    radar: { 社交: 3, 洁癖: 5, 摸鱼: 3, 憋功: 3 },
+    good: 'Bathroom Critic Pooper', goodReason: '同类相吸，审美旗鼓相当。',
+    bad: 'Risk Taker Pooper', badReason: '他无所畏惧，你步步惊心。',
+    beat: 97,
+    share: 'Luxury Pooper 报到——上厕所也是生活美学。'
+  }
+};
